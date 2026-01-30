@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>{{ title }}</h1>
+    
+    <div class="card shadow-sm p-4 mb-4">
+        <h3>Cześć, jestem {{ user.name }}!</h3>
+        <p class="lead text-muted">{{ user.description }}</p>
+    </div>
+
+    <hr class="my-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h4>Moje umiejętności:</h4>
+        
+        <div class="btn-group">
+            <a href="/about-me?sort=az" class="btn btn-outline-primary btn-sm">Sortuj A-Z</a>
+            <a href="/about-me?sort=za" class="btn btn-outline-primary btn-sm">Sortuj Z-A</a>
+            <a href="/about-me" class="btn btn-outline-secondary btn-sm">Reset</a>
+        </div>
+    </div>
+
+    <ul class="list-group">
+        {% for skill in skills %}
+            <li class="list-group-item">{{ skill }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>{{ title }}</h1>
+    
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h4 class="card-title">Dane kontaktowe</h4>
+                    <p class="card-text">Masz pytania? Skontaktuj się ze mną!</p>
+                    
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <strong>Email:</strong> kontakt@mojprojekt.pl
+                        </li>
+                        <li class="mb-2">
+                            <strong>Telefon:</strong> +48 123 456 789
+                        </li>
+                        <li class="mb-2">
+                            <strong>Lokalizacja:</strong> Warszawa, Polska
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="alert alert-info">
+                To jest projekt zaliczeniowy. Formularz kontaktowy jest obecnie wyłączony, ale możesz napisać bezpośrednio na maila!
+            </div>
+        </div>
+    </div>
+{% endblock %}
